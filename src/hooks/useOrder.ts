@@ -18,7 +18,7 @@ export default function useOrder() {
             const updatedOrder = order.map(orderItem => orderItem.id === item.id ? { ...orderItem, quantity: orderItem.quantity + 1 } : orderItem)
             setOrder(updatedOrder);
         } else {
-            // Nueva instancia para el quantity
+            // Nueva instancia para agregar el quantity
             const newItem = { ...item, quantity: 1 };
             // Agregamos una copia y el newItem
             setOrder([...order, newItem]);
